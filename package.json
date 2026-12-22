@@ -1,0 +1,16 @@
+{
+  "name": "event-booking-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Event Booking Platform - Full-stack MERN web application with OTP verification, JWT authentication, role-based access control, and admin analytics dashboard.",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n \"API,WEB\" -c \"indigo,cyan\" \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start": "concurrently -n \"API,WEB\" -c \"indigo,cyan\" \"npm --prefix backend run start\" \"npm --prefix frontend run preview\"",
+    "build": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
