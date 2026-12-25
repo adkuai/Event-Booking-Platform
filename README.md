@@ -1,4 +1,4 @@
-# Event Booking Platform 
+# Event Booking Platform
 
 A full-stack MERN (**MongoDB, Express.js, React.js, Node.js**) web application for discovering events and booking tickets with **email OTP verification**, **JWT authentication**, **role-based access control**, **Nodemailer notifications**, and an **Admin Analytics Dashboard** — designed in a clean, original light slate & royal indigo interface with hidden scrollbars.
 
